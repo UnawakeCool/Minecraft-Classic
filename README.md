@@ -14,8 +14,12 @@ Play the early classic version of Minecraft on Windows now. Mac and Linux versio
 
 ## How to Play
 - Download the game folder.
-- Double-click the `.exe` file to play instantly.
+- Double-click `Minecraft-Classic-Windows.exe` to play instantly.
 - No installation required.
+
+> ⚠️ **Windows SmartScreen Note:** 
+> Because this is an independent indie game, Windows SmartScreen might show a warning. 
+> To play, click **"More info"** and then select **"Run anyway"**.
 
 ## Controls
 - Use `W`, `A`, `S`, `D` keys to walk.
@@ -28,4 +32,3 @@ Play the early classic version of Minecraft on Windows now. Mac and Linux versio
 - Mac OS support.
 - Linux support.
 - Multiplayer servers.
-
