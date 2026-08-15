@@ -25,7 +25,8 @@ Play the early classic version of Minecraft on Windows now. Mac and Linux versio
 - Use `W`, `A`, `S`, `D` keys to walk.
 - Move your mouse to look around.
 - Left-click to break a block.
-- Right-click to place a block.
+- Left-click to place a block.
+- Right-click to switch between placing and breaking.
 - Press `E` to open your inventory.
 
 ## Coming Soon
